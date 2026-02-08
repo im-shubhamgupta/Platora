@@ -1,0 +1,76 @@
+we create a Resturant managment system 
+
+
+sudo chmod +776 -R setup.txt
+sudo echo "install node " >> setup.txt
+
+
+npm run serve
+
+
+***********setup project*********
+
+
+    Youtube channel: step by step
+
+    #documentation 
+    https://cli.vuejs.org/
+
+
+
+    npm install -g @vue/cli    #global
+    vue create my-project
+
+    vue -V     #vue cli version  @vue/cli 5.0.9
+
+    npm run serve
+
+
+
+
+
+********#3rd Video**********
+
+    babel.config      #use for different browser adjustment
+
+    It's define the whole project rules ,
+    browser k according js syntax convert karta hai
+    babel.config.js is the global configuration file used by Babel to define presets and plugins for transpiling modern JavaScript into browser-compatible code.
+
+***********#4th video***************
+
+make sign-up component
+add input fields
+Add style to component
+
+
+
+*******upload to GIT*******
+
+
+git remote add origin https://github.com/im-shubhamgupta/Platora.git
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**********Name suggest for project*************
+platora
+Rasayanam
+Annapath
+BhojStack
+Sutra
+
+
+
+
+
